@@ -1,0 +1,7 @@
+{
+  "name": "NEON-XOX: Next-Gen Tic-Tac-Toe",
+  "description": "A futuristic, high-stakes Tic-Tac-Toe experience featuring dynamic board sizes, AI opponents, and multiple game modes including Timed and Challenge.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
